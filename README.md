@@ -14,7 +14,7 @@ Real-time analysis of Gran Turismo 7 lap data: detect corners, braking zones, an
 
 ### Prerequisites
 - Python 3.8+
-- Gran Turismo 7 on PS5
+- *(Optional)* Gran Turismo 7 on PS5 for live recording
 
 ### Installation
 ```bash
@@ -22,21 +22,20 @@ cd Project_GT7
 pip install -r requirements.txt
 ```
 
-## How to Test (With Sample Data)
+### ⚡ Test Immediately with Sample Data
+You can test the full analysis and comparison features **without a PS5** using the included CSV files from recorded lap data:
 
-Run the demo with sample CSV files:
-
-### Windows:
+**Windows:**
 ```bash
 run_demo.bat
 ```
 
-### Mac/Linux:
+**Mac/Linux:**
 ```bash
 bash run_demo.sh
 ```
 
-### Or manually:
+Or manually:
 ```bash
 cd Project_GT7
 python corner/main.py csvLogs/gt7_23-06-11-50.csv csvLogs/gt7_24-06-16-40.csv
@@ -61,7 +60,7 @@ Corner 3: DSpeed = 6.5 km/h | DDist = 27.8 m [OK]
 Corner 4: DSpeed = -4.0 km/h | DDist = 9.27 m [OK]
 Corner 5: DSpeed = -19.47 km/h | DDist = 55.09 m [FAIL]
 Corner 6: DSpeed = -17.21 km/h | DDist = 20.75 m [FAIL]
-Corner 7: DSpeed = -21.36 km/h | DDist = 28.77 m [FAIL]
+Corner 7: DSpeed = -21.36 km/h | DDist = 27.77 m [FAIL]
 ```
 
 ### Visualization
@@ -70,7 +69,9 @@ Corner 7: DSpeed = -21.36 km/h | DDist = 28.77 m [FAIL]
 
 The matplotlib output shows both laps overlaid on a track map with corners marked and braking zones highlighted.
 
-## Live Usage (With PS5 Connected)
+## Live Recording & Analysis (PS5 Required)
+
+To record live telemetry from your PS5 and analyze it:
 
 1. **Record a lap:**
 ```bash
@@ -78,7 +79,7 @@ cd Project_GT7
 python telemetry/main.py
 ```
 
-2. **Analyze and compare laps:**
+2. **Analyze and compare your recorded laps:**
 ```bash
 cd corner
 python main.py ../csvLogs/lap1.csv ../csvLogs/lap2.csv
